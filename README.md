@@ -1,2 +1,22 @@
-# UnfinishedVictories
-Private development and version archive for the TNO multipolar Cold War submod.
+# Unfinished Victories | 未竟之胜利
+
+**非官方 Hearts of Iron IV / The New Order (TNO) 子模组**，探索以伊比利亚联盟、土耳其和意大利为核心的多极冷战扩展。
+
+## 下载
+
+**[0.2.2 开发测试版](./UnfinishedVictories-0.2.2.zip)** 是本仓库当前最新归档。历史版本 0.1.0–0.2.1 同样提供下载，便于回溯。
+
+主要内容：
+- 伊比利亚双柱政治、战后重建、两洋海外与红色国际路线。
+- 土耳其四条政治路线、四方内战及第二、第三次意土战争的多档结局。
+- 区域列强的外交、经济圈与力量投射，接入原版 TNO 系统。
+
+0.2.2 为开发中的测试版。PLUS ULTRA 超事件和新闻排版已经进行游戏内预览检查；部分战争结算、殖民地叛乱联动和长期运行仍待进一步验证。建议使用独立存档测试。
+
+## 安装
+
+1. 下载所需版本 ZIP，解压其中 `UnfinishedVictories` 文件夹与 `UnfinishedVictories.mod` 至 HOI4 的 `mod` 目录。
+2. 启用原版 TNO、对应中文汉化与本子模组（依赖须另外安装）。
+3. 建议不要同时启用多个本子模组版本，且新版本使用独立存档。
+
+本项目为非官方架空历史游戏模组，与原版 TNO 制作组及 Paradox Interactive 无隶属关系。原版游戏和原版 TNO 需单独获取；本仓库不提供原版游戏或完整原版 TNO。历史版本用于备份，优先使用最新版本。
