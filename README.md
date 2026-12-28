@@ -4,7 +4,7 @@
 
 ## 下载
 
-**[0.2.2 开发测试版](./UnfinishedVictories-0.2.2.zip)** 是本仓库当前最新归档。历史版本 0.1.0–0.2.1 同样提供下载，便于回溯。
+**[HD R3 Levant 开发测试版](./UV-Atlas-HD-R3-Levant-test.zip)** 是截至 2026-12-28 本仓库最新归档。包含 R1P 议会双入口，以及罗德岛、黎凡特战时国策。静态检查通过，但尚未完成实机验收。历史版本仍保留，便于回溯。
 
 主要内容：
 - 伊比利亚双柱政治、战后重建、两洋海外与红色国际路线。
@@ -15,8 +15,44 @@
 
 ## 安装
 
-1. 下载所需版本 ZIP，解压其中 `UnfinishedVictories` 文件夹与 `UnfinishedVictories.mod` 至 HOI4 的 `mod` 目录。
+1. 下载所需版本 ZIP，解压对应 ZIP 内的模组文件夹与同名 `.mod` 文件至 HOI4 的 `mod` 目录（不同测试版目录名可能不同）。
 2. 启用原版 TNO、对应中文汉化与本子模组（依赖须另外安装）。
 3. 建议不要同时启用多个本子模组版本，且新版本使用独立存档。
 
 本项目为非官方架空历史游戏模组，与原版 TNO 制作组及 Paradox Interactive 无隶属关系。原版游戏和原版 TNO 需单独获取；本仓库不提供原版游戏或完整原版 TNO。历史版本用于备份，优先使用最新版本。
+
+
+## 新增历史归档（2026-12-28）
+
+下列为开发版本和阶段测试包，并非稳定发行版；旧测试包仅供回溯，建议优先测试最新版本。R2 初版已被 R2 fixed 和 R3 取代。
+
+- [UnfinishedVictories-0.2.3.zip](./UnfinishedVictories-0.2.3.zip)
+- [UnfinishedVictories-0.2.4.zip](./UnfinishedVictories-0.2.4.zip)
+- [UnfinishedVictories-0.2.5.zip](./UnfinishedVictories-0.2.5.zip)
+- [UnfinishedVictories-0.2.6.zip](./UnfinishedVictories-0.2.6.zip)
+- [UnfinishedVictories-0.2.7.zip](./UnfinishedVictories-0.2.7.zip)
+- [UnfinishedVictories-0.2.8.zip](./UnfinishedVictories-0.2.8.zip)
+- [UnfinishedVictories-0.2.8-tested.zip](./UnfinishedVictories-0.2.8-tested.zip)
+- [UV029-PW-test.zip](./UV029-PW-test.zip)
+- [UV0210-PW-test.zip](./UV0210-PW-test.zip)
+- [UV0211-PW-test.zip](./UV0211-PW-test.zip)
+- [UV0212-PW-test.zip](./UV0212-PW-test.zip)
+- [UV0212-PW-initfix.zip](./UV0212-PW-initfix.zip)
+- [UV0212-PW-assembly.zip](./UV0212-PW-assembly.zip)
+- [UV0212-PW-divan.zip](./UV0212-PW-divan.zip)
+- [UV0213-PW-DivanText-reviewed.zip](./UV0213-PW-DivanText-reviewed.zip)
+- [UV0214-Turkey-Divan.zip](./UV0214-Turkey-Divan.zip)
+- [UV0215-Turkey-Ankara.zip](./UV0215-Turkey-Ankara.zip)
+- [UV0216-Turkey-Divan.zip](./UV0216-Turkey-Divan.zip)
+- [UV0217-Turkey-Atlas.zip](./UV0217-Turkey-Atlas.zip)
+- [UV-Atlas-B-test.zip](./UV-Atlas-B-test.zip)
+- [UV-Atlas-C-test.zip](./UV-Atlas-C-test.zip)
+- [UV-Atlas-C-Selection-test.zip](./UV-Atlas-C-Selection-test.zip)
+- [UV-Atlas-C-Selection-Color-test.zip](./UV-Atlas-C-Selection-Color-test.zip)
+- [UV-Atlas-C-Selection-Claude-test.zip](./UV-Atlas-C-Selection-Claude-test.zip)
+- [UV-Atlas-C-Focus-Source-test.zip](./UV-Atlas-C-Focus-Source-test.zip)
+- [UV-Atlas-HD-R1-test.zip](./UV-Atlas-HD-R1-test.zip)
+- [UV-Atlas-HD-R1P-parliament-test.zip](./UV-Atlas-HD-R1P-parliament-test.zip)
+- [UV-Atlas-HD-R2-Rhodes-test.zip](./UV-Atlas-HD-R2-Rhodes-test.zip)
+- [UV-Atlas-HD-R2-Rhodes-fixed-test.zip](./UV-Atlas-HD-R2-Rhodes-fixed-test.zip)
+- [UV-Atlas-HD-R3-Levant-test.zip](./UV-Atlas-HD-R3-Levant-test.zip)
