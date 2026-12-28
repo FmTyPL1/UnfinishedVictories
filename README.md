@@ -4,7 +4,7 @@
 
 ## 下载
 
-**[HD R3 Levant 开发测试版](./UV-Atlas-HD-R3-Levant-test.zip)** 是截至 2026-12-28 本仓库最新归档。包含 R1P 议会双入口，以及罗德岛、黎凡特战时国策。静态检查通过，但尚未完成实机验收。历史版本仍保留，便于回溯。
+**[HD R4 Aegean 开发测试版](./UV-Atlas-HD-R4-Aegean-test.zip)** 是截至 2026-12-28 本仓库最新归档。包含 R1P 议会双入口，以及罗德岛、黎凡特、爱琴海战时国策。静态检查通过，但尚未完成实机验收。历史版本仍保留，便于回溯。
 
 主要内容：
 - 伊比利亚双柱政治、战后重建、两洋海外与红色国际路线。
@@ -56,3 +56,4 @@
 - [UV-Atlas-HD-R2-Rhodes-test.zip](./UV-Atlas-HD-R2-Rhodes-test.zip)
 - [UV-Atlas-HD-R2-Rhodes-fixed-test.zip](./UV-Atlas-HD-R2-Rhodes-fixed-test.zip)
 - [UV-Atlas-HD-R3-Levant-test.zip](./UV-Atlas-HD-R3-Levant-test.zip)
+- [UV-Atlas-HD-R4-Aegean-test.zip](./UV-Atlas-HD-R4-Aegean-test.zip)
