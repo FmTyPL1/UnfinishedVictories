@@ -57,3 +57,11 @@
 - [UV-Atlas-HD-R2-Rhodes-fixed-test.zip](./UV-Atlas-HD-R2-Rhodes-fixed-test.zip)
 - [UV-Atlas-HD-R3-Levant-test.zip](./UV-Atlas-HD-R3-Levant-test.zip)
 - [UV-Atlas-HD-R4-Aegean-test.zip](./UV-Atlas-HD-R4-Aegean-test.zip)
+
+
+## P54Lab A27 公开开发增量（2026-12-30）
+
+- [UV-P54Lab-A27-public-patches.zip](./UV-P54Lab-A27-public-patches.zip)
+- 包含39份自有扩展/适配文本文件、A26→A27议会增量、德国57个中文键补丁、1200条活动文件校验索引、26个已记录版本的归档哈希。
+- 这不是完整可独立运行的整合模组；原始游戏、第三方未公开源文件和资产、音乐、存档不在公开包中。A27仅通过早期场景的实际存档读档和推进验证；后期路线尚未完整验证。
+- ZIP SHA-256：627c16a0d16f29f3076a4ff36cd7842d8daa7314c310f8eeda6beed5db1301fe
